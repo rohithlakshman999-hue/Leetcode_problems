@@ -10,6 +10,7 @@ Solving daily leetcode problems
 | [0054-spiral-matrix](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0073-set-matrix-zeroes) |
+| [0090-subsets-ii](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0164-maximum-gap) |
@@ -129,4 +130,12 @@ Solving daily leetcode problems
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0155-min-stack) |
+## Backtracking
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0090-subsets-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
