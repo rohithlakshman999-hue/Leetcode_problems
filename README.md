@@ -58,6 +58,7 @@ Solving daily leetcode problems
 | [0020-valid-parentheses](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0020-valid-parentheses) |
 | [0402-remove-k-digits](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3174-clear-digits](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/3174-clear-digits) |
 ## Matrix
 |  |
@@ -79,6 +80,7 @@ Solving daily leetcode problems
 | [0402-remove-k-digits](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0402-remove-k-digits) |
 | [0735-asteroid-collision](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0735-asteroid-collision) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3174-clear-digits](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
