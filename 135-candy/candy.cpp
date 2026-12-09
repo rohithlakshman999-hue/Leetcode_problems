@@ -13,7 +13,7 @@ public:
         }
         int sum=left[n-1];
         int cur=1;
-        int right=1;
+        int right=1;                                          //this is to reduce the space complexity//
         for(int i=n-2;i>=0;i--){
             if(ratings[i]>ratings[i+1]){
                 cur++;
