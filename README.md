@@ -143,4 +143,8 @@ Solving daily leetcode problems
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0090-subsets-ii) |
+## Database
+|  |
+| ------- |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1141-user-activity-for-the-past-30-days-i) |
 <!---LeetCode Topics End-->
