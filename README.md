@@ -14,6 +14,7 @@ Solving daily leetcode problems
 | [0128-longest-consecutive-sequence](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0164-maximum-gap) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0735-asteroid-collision](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0735-asteroid-collision) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -22,6 +23,7 @@ Solving daily leetcode problems
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Math
@@ -105,6 +107,7 @@ Solving daily leetcode problems
 | ------- |
 | [0061-rotate-list](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0061-rotate-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0234-palindrome-linked-list) |
 ## Sorting
 |  |
