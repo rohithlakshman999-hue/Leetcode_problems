@@ -11,6 +11,7 @@ Solving daily leetcode problems
 | [0056-merge-intervals](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0073-set-matrix-zeroes) |
 | [0090-subsets-ii](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0090-subsets-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0164-maximum-gap) |
@@ -34,6 +35,7 @@ Solving daily leetcode problems
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
