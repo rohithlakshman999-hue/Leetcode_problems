@@ -1,11 +1,14 @@
 class Solution(object):
-    def subsets(self, arr):
-        ans=[[]]
-
-        for x in arr:
-            new=[]
-            for old in ans:
-                new.append(old+[x])
-            ans+=new
-
-        return ans
+    def subsets(self, nums):
+        result=[]
+        def array(ind,path):
+            if ind==len(nums):
+                result.append(list(path))
+                return 
+            path.append(nums[ind])
+            array(ind+1,path)
+            path.pop()
+            array(ind+1,path)
+        array(0,[])
+        return result
+    
