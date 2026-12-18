@@ -18,6 +18,7 @@ Solving daily leetcode problems
 | [0162-find-peak-element](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0322-coin-change](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0322-coin-change) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0735-asteroid-collision](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
@@ -39,6 +40,7 @@ Solving daily leetcode problems
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0322-coin-change](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -166,4 +168,16 @@ Solving daily leetcode problems
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
