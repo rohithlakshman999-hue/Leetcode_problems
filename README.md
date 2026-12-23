@@ -22,6 +22,7 @@ Solving daily leetcode problems
 | [0540-single-element-in-a-sorted-array](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0735-asteroid-collision](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
+| [0997-find-the-town-judge](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0997-find-the-town-judge) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1861-rotating-the-box](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1861-rotating-the-box) |
 ## Binary Search
@@ -58,6 +59,7 @@ Solving daily leetcode problems
 | [0128-longest-consecutive-sequence](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0904-fruit-into-baskets](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
+| [0997-find-the-town-judge](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0997-find-the-town-judge) |
 ## Union-Find
 |  |
 | ------- |
@@ -180,4 +182,8 @@ Solving daily leetcode problems
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0322-coin-change) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
