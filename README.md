@@ -24,6 +24,7 @@ Solving daily leetcode problems
 | [0904-fruit-into-baskets](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0997-find-the-town-judge) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1598-crawler-log-folder](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1598-crawler-log-folder) |
 | [1861-rotating-the-box](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1861-rotating-the-box) |
 ## Binary Search
 |  |
@@ -72,6 +73,7 @@ Solving daily leetcode problems
 | [0402-remove-k-digits](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1598-crawler-log-folder](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1598-crawler-log-folder) |
 | [3174-clear-digits](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/3174-clear-digits) |
 ## Matrix
 |  |
@@ -95,6 +97,7 @@ Solving daily leetcode problems
 | [0735-asteroid-collision](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0735-asteroid-collision) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1598-crawler-log-folder](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/1598-crawler-log-folder) |
 | [3174-clear-digits](https://github.com/rohithlakshman999-hue/Leetcode_problems/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
